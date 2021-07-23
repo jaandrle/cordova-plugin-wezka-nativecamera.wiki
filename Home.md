@@ -1,5 +1,3 @@
-# cordova-plugin-wezka-nativecamera
-
 ## CZ
 ### Instalace
 ```terminal
